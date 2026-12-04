@@ -38,12 +38,12 @@ Official Taiga Docker images are x86-only. The cluster managing RBWR internal sy
 - **Auto:** push any change to the `stable` branch of any of the 4 repos or `taiga-docker`
 - **Manual:** Actions tab → Build Taiga Images → Run workflow → select `stable`
 
-## When transferred to Hydroxide-RBWR org
+## Moving to another account or org
 
 In `.github/workflows/build.yml`:
-- Change `ORG: s0mina` → `ORG: hydroxide-rbwr`
-- Change all 4 `repo: s0mina/taiga-*` → `repo: Hydroxide-RBWR/taiga-*`
+- Change `ORG: s0mina` to the new owner
+- Change all 4 `repo: s0mina/taiga-*` entries to point at the new owner's forks
 
 ## Deployment
 
-See `Hydroxide-Infra/jobs/taiga*.nomad.hcl` for the Nomad deployment specs (to be added).
+Deployment specs live outside this repo; the images work with any orchestrator that can pull multi-arch images.
