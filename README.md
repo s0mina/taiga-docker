@@ -4,7 +4,7 @@ This is a fork of `taigaio/taiga-docker` with ARM64 support and automated multi-
 
 ## Why this fork exists
 
-Official Taiga Docker images are x86-only. The Hydroxide cluster runs on ARM64 nodes, so images need to be rebuilt for ARM. This fork handles that automatically via GitHub Actions.
+Official Taiga Docker images are x86-only. The cluster managing RBWR internal systems (April–May 2026) runs on ARM64 nodes, so images need to be rebuilt for ARM. This fork handles that automatically via GitHub Actions.
 
 ## Changes from upstream
 
